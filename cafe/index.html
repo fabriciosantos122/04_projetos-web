@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Cafena</title>
+    <link
+        rel="shortcut icon"
+        href="imagens/logo-cafe.ico"
+        type="image/x-icon"
+    >
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <img
+                src="imagens/logo-cafe.png"
+                alt="café"
+                class="logo-img"
+            >
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="menu-lateral" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="logo-nav" id="menu-lateral">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#menu"><span>Menu</span></a></li>
+                <li><a href="#avaliacoes">Avaliações</a></li>
+                <li><a href="#enderecos">Endereços</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+            <div class="lupa-car">
+                <span class="lupa"></span>
+                <span class="car"></span>
+            </div>
+        </nav>
+    </header>
+    <button class="nav-backdrop" type="button" aria-label="Fechar menu" tabindex="-1" aria-hidden="true"></button>
+
+    <div class="hello" id="inicio">
+        <img
+            class="img-principal"
+            src="imagens/cafe-principal.jpg"
+            alt="cafe"
+        >
+        <section class="welcome">
+            <h1>Um Lugar de <span>Sensação</span>.</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates eos dolores ad esse nam optio itaque
+                ipsam, praesentium omnis, vel temporibus deleniti unde doloremque porro amet ducimus eligendi animi a.
+            </p>
+            <button type="button">Escolher Café</button>
+        </section>
+    </div>
+    <main>
+        <section class="enderecos" id="enderecos">
+            <h1><span>Nossos</span> Endereços</h1>
+            <div class="carrossel" aria-roledescription="carrossel" aria-label="Unidades da cafeteria">
+                <div class="slide ativo">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps?q=Rua%20Guaemb%C3%BA,%20123,%20Cafel%C3%A2ndia%20-%20SP&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa da unidade Rua Guaembú"></iframe>
+                    </div>
+                    <address class="lista-enderecos">
+                        <span class="endereco-label">Unidade 1</span>
+                        <h2>Rua Guaembú</h2>
+                        <p>Número: 123</p>
+                        <p>CEP: 16500-000</p>
+                        <p>Cafelândia - SP</p>
+                        <p><strong>Horário:</strong> Seg. a Sáb. - 08h às 18h</p>
+                    </address>
+                </div>
+                <div class="slide">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps?q=Rua%20dos%20Bar%C3%B5es,%20456,%20Cafel%C3%A2ndia%20-%20SP&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa da unidade Rua dos Barões"></iframe>
+                    </div>
+                    <address class="lista-enderecos">
+                        <span class="endereco-label">Unidade 2</span>
+                        <h2>Rua dos Barões</h2>
+                        <p>Número: 456</p>
+                        <p>CEP: 16500-010</p>
+                        <p>Cafelândia - SP</p>
+                        <p><strong>Horário:</strong> Seg. a Sáb. - 09h às 19h</p>
+                    </address>
+                </div>
+                <div class="slide">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps?q=Rua%20Am%C3%A2ncio%20Fonseca,%20789,%20Cafel%C3%A2ndia%20-%20SP&output=embed" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa da unidade Rua Amâncio Fonseca"></iframe>
+                    </div>
+                    <address class="lista-enderecos">
+                        <span class="endereco-label">Unidade 3</span>
+                        <h2>Rua Amâncio Fonseca</h2>
+                        <p>Número: 789</p>
+                        <p>CEP: 16500-020</p>
+                        <p>Cafelândia - SP</p>
+                        <p><strong>Horário:</strong> Seg. a Dom. - 08h às 20h</p>
+                    </address>
+                </div>
+            </div>
+            <div class="carrossel-controles" aria-label="Controles do carrossel">
+                <button type="button" class="carrossel-anterior" aria-label="Endereço anterior">&#8249;</button>
+                <div class="carrossel-indicadores" aria-label="Escolher endereço">
+                    <button type="button" class="indicador ativo" aria-label="Mostrar unidade 1" aria-current="true"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar unidade 2"></button>
+                    <button type="button" class="indicador" aria-label="Mostrar unidade 3"></button>
+                </div>
+                <button type="button" class="carrossel-proximo" aria-label="Próximo endereço">&#8250;</button>
+            </div>
+        </section>
+        <section class="avaliacoes" id="avaliacoes">
+            <h1>Nossos <span>Clientes</span></h1>
+            <p>O que outros Clientes dizem.</p>
+
+            <div class="box-avaliacoes">
+                <a
+                    href="https://google.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="box-ava"
+                >
+                    <p class="comentario">O café é muito saboroso e o atendimento deixa a visita ainda mais agradável.
+                    </p>
+                    <img
+                        src="imagens/pic-1.png"
+                        alt="Foto de John"
+                    >
+                    <h3>John</h3>
+                    <p class="estrelas">★★★★★</p>
+                </a>
+
+                <a
+                    href="https://instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="box-ava"
+                >
+                    <p class="comentario">O café é muito saboroso e o atendimento deixa a visita ainda mais agradável.
+                    </p>
+                    <img
+                        src="imagens/pic-2.png"
+                        alt="Foto de Mariana"
+                    >
+                    <h3>Mariana</h3>
+                    <p class="estrelas">★★★★☆</p>
+                </a>
+
+                <a
+                    href="https://ifood.com.br"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="box-ava"
+                >
+                    <p class="comentario">Ambiente acolhedor, cafeteria bonita e cappuccino simplesmente perfeito.</p>
+                    <img
+                        src="imagens/pic-3.png"
+                        alt="Foto de Lucas"
+                    >
+                    <h3>Lucas</h3>
+                    <p class="estrelas">★★★★★</p>
+                </a>
+            </div>
+
+        </section>
+        <article class="about" id="sobre">
+            <h1>Nossa <span>História</span></h1>
+            <div class="row">
+                <div class="image">
+                    <img
+                        src="imagens/about-img.jpeg"
+                        alt=""
+                    >
+                </div>
+                <div class="content">
+                    <h3>O que faz nosso <span>café especial</span>!</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tempora ipsum sunt asperiores vero
+                        eveniet,
+                        inventore totam quae dolor optio a ad, quo non delectus distinctio placeat tempore magnam quis
+                        aliquid!
+                        <a href="">Ler mais...</a>
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <section class="menu" id="menu">
+            <h1>Nosso <span>Menu</span></h1>
+            <p>Escolha e se delicie com Sensações de Sabores!</p>
+            <div class="box-menu">
+
+                <div class="box"><img
+                        src="imagens/menu-1.png"
+                        alt=""
+                    >
+                    <h3>Espresso</h3>
+                    <p>R$ 8,50</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+                <div class="box"><img
+                        src="imagens/menu-2.png"
+                        alt=""
+                    >
+                    <h3>Cappuccino</h3>
+                    <p>R$ 12,90</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+                <div class="box"><img
+                        src="imagens/menu-2.png"
+                        alt=""
+                    >
+                    <h3>Latte</h3>
+                    <p>R$ 10,50</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+                <div class="box"><img
+                        src="imagens/menu-4.png"
+                        alt=""
+                    >
+                    <h3>Mocha</h3>
+                    <p>R$ 14,00</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+                <div class="box"><img
+                        src="imagens/menu-5.png"
+                        alt=""
+                    >
+                    <h3>Macchiato</h3>
+                    <p>R$ 11,50</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+                <div class="box"><img
+                        src="imagens/menu-6.png"
+                        alt=""
+                    >
+                    <h3>Caramel Latte</h3>
+                    <p>R$ 15,90</p>
+                    <a href="">Adicione no carrinho</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img
+            src="imagens/instagram.png"
+            alt=""
+        >
+        <img
+            src="imagens/whatsapp.png"
+            alt=""
+        >
+        <img
+            src="imagens/telefone64.png"
+            alt=""
+        >
+        <p>Todos os direitos reservados &copy;</p>
+        <p>Site dessenvolvido por <a href="">DevCrazy</a></p>
+    </footer>
+</body>
+
+</html>
